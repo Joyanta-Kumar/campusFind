@@ -1378,15 +1378,3 @@ The following prioritization will guide implementation.
 | Advanced dashboard statistics | P3 |
 
 The team should implement all critical requirements before optional improvements.
-
----
-
-# 10. Conclusion
-
-This Software Requirements Specification defines the functional and non-functional requirements of CampusFind.
-
-It describes the overall system, users, operating environment, interfaces, business rules, data requirements, use cases, security expectations, and acceptance criteria.
-
-The document will serve as the basis for the next Waterfall phase: system and database design.
-
-**Document Status:** Draft – Awaiting review and approval.

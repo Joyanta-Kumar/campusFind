@@ -644,15 +644,3 @@ The system will be considered to satisfy the major user requirements when the fo
 12. Administrators can mark found items as returned after physical handover.
 13. Private information and claim evidence remain inaccessible to ordinary students.
 14. Important administrative actions are recorded.
-
----
-
-## 11. Conclusion
-
-This document establishes the user-level requirements for CampusFind.
-
-It defines the expected functionality, user permissions, business rules, privacy expectations, constraints, and acceptance expectations.
-
-The document will be used as the basis for preparing the IEEE 830-style Software Requirements Specification and subsequent system design documentation.
-
-**Document Status:** Draft – Awaiting team review and approval.

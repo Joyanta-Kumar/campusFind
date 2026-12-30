@@ -203,9 +203,3 @@ The project will be considered complete when:
 - Main test cases have been executed.
 - Deployment has been completed or documented with any limitations.
 - The final report and presentation are ready.
-
-## 12. Conclusion
-
-This project management plan establishes the team's responsibilities, work breakdown, schedule, effort estimates, risk-management approach, and quality-management activities.
-
-It will guide the team throughout the development of CampusFind.
