@@ -1,0 +1,4 @@
+{ "name": "campusfind", "version": "1.0.0", "type": "module",
+  "scripts": { "start": "node --env-file=.env server.js" },
+  "engines": { "node": "22.x" },
+  "dependencies": { "@supabase/supabase-js": "^2", "express": "^5" } }
